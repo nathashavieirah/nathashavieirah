@@ -1,4 +1,4 @@
-## Oii sou nathasha vieira
+## Oii sou nathasha v
 
 <!--
 **nathashavieirah/nathashavieirah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
